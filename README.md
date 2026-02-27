@@ -148,9 +148,29 @@ Open: `http://localhost:3000`
 - `npm run build` -> production build
 - `npm run start` -> run production server
 - `npm run lint` -> lint
+- `npm run test` -> run Jest unit tests
+- `npm run test:watch` -> run tests in watch mode
+- `npm run test:coverage` -> run tests with coverage report
 - `npm run prisma:generate` -> generate Prisma Client
 - `npm run prisma:migrate` -> run Prisma migrate dev
 - `npm run prisma:seed` -> populate sample data
+
+## Test Coverage (Jest)
+
+The project includes a Jest test suite focused on business logic and utility functions.
+
+Current scope:
+
+- `lib/controllers.ts`: product listing filters/sorting, cart operations, checkout validation, and cart-to-order flow
+- `lib/format.ts`: currency formatting behavior
+
+Run coverage:
+
+```bash
+npm run test:coverage
+```
+
+Coverage reports are generated in the `coverage/` directory.
 
 ## Recommended Functional Test Flow
 
